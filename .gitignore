@@ -1,0 +1,18 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+src/main/webapp/WEB-INF/mail.properties
+**/mail.properties
+
+# Compiled bytecode & build outputs
+build/
+target/
+*.class
+*.war
+*.ear
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+*.log

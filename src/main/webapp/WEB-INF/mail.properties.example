@@ -1,0 +1,7 @@
+# Copy this file to mail.properties in the same folder (WEB-INF/mail.properties)
+# and fill in your Gmail credentials and OTP microservice API key.
+# Alternatively, set environment variables:
+#   MUSTANG_MAIL_USERNAME, MUSTANG_MAIL_PASSWORD, MUSTANG_OTP_API_KEY
+mail.username=your-email@gmail.com
+mail.password=your-16-char-gmail-app-password
+otp.api.key=your-otp-microservice-api-key
